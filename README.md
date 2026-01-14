@@ -1,0 +1,1 @@
+# Design-of-Auxetic-Cellular-Structure-embedded-Energy-absorbing-Box
